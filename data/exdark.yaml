@@ -1,0 +1,29 @@
+# Update these paths to point to your dataset.
+# Expected structure (example):
+# datasets/exdark/
+# ├── images/
+# │   ├── train/  (images)
+# │   └── val/    (images)
+# └── labels/
+#     ├── train/  (YOLO txt labels)
+#     └── val/    (YOLO txt labels)
+
+path: datasets/exdark   # <-- change this to your absolute/relative dataset root if needed
+train: images/train
+val: images/val
+test: images/val
+
+# ExDARK has 12 classes; adapt if your split has fewer/more (must match your labels).
+names:
+  0: Bicycle
+  1: Boat
+  2: Bottle
+  3: Bus
+  4: Car
+  5: Cat
+  6: Chair
+  7: Cup
+  8: Dog
+  9: Motorbike
+  10: People
+  11: Table
